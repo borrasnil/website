@@ -9,7 +9,4 @@ Hello, i'm Nil! Welcome to my page.
 
 ### Check these out
 - [How to VIM](tutorials/vim-0)
-- [Rust Blogs](blog/2026-11-19-rust_blogs)
-
-
-
+- [Blog Index](blog/2026-11-19-blog_index)
