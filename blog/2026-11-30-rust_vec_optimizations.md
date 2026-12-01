@@ -3,7 +3,8 @@ title: Vec Optimizations in Rust
 ---
 
 # Vec Optimizations in Rust
-blablalba
+In this blog i will be explaining different optimizations techniques using `Vec`
+in Rust.
 
 ## Creating an empty Vec
 The best way of creating a zero-filled `Vec` with size `n` is with `vec![0; n]`.
