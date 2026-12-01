@@ -10,7 +10,7 @@ This page will work as a index for all the blogs i create.
 - [Blog index](2026-11-19-blog_index)
 - [Rust lazylock](2026-11-19-rust_lazylock)
 - [Rust niche filling](2026-11-20-rust_niche_filling)
-- [Rust Vec oprimizations](2026-11-30-rust_vec_oprimizations)
+- [Rust Vec optimizations](2026-11-30-rust_vec_optimizations)
 
 # Cool trick i use
 Since I am serving static HTML files everytime I decide to create a new blog I need
