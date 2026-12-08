@@ -74,5 +74,5 @@ comes from, the `rustc_builtin_macros` crate is the responsable of defining the 
 # Conclusion
 Macros are a powerful resource, but to unlock its full potential you need
 to understand how they work. This blog just covers some of the macros provided 
-by the standard library, go check the (official documentation)[https://doc.rust-lang.org/std/index.html#macros] 
+by the standard library, go check this (link)[https://doc.rust-lang.org/std/index.html#macros] 
 if you are interested. 
