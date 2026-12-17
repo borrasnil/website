@@ -3,13 +3,8 @@ title: Vec Optimizations in Rust
 ---
 
 # Vec Optimizations in Rust
-<<<<<<< HEAD
 In this blog I will be explaining different optimizations you can do
-with the `Vec` type in Rust.
-=======
-In this blog i will be explaining different optimizations techniques using `Vec`
-in Rust.
->>>>>>> 2386baa36563c3c87da27ae83c75c63c2dd3e8c0
+with the `Vec` collection in Rust.
 
 ## Creating an empty Vec
 The best way of creating a zero-filled `Vec` with size `n` is with `vec![0; n]`.

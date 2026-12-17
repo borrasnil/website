@@ -7,11 +7,10 @@ Hello, i'm Nil! Welcome to my page.
 
 [GitHub](https://github.com/borrasnil)
 
-### Check these out
+# Tutorials
 - [How to VIM](tutorials/vim-0)
 
 # Blogs
-
 - [Rust lazylock](blog/2026-11-19-rust_lazylock)
 - [Rust niche filling](blog/2026-11-20-rust_niche_filling)
 - [Rust Vec optimizations](blog/2026-11-30-rust_vec_optimizations)

@@ -4,7 +4,7 @@ title: Niche filling in Rust
 
 # Niche filling in Rust
 While reading the Rust for Rustaceans book I came along a topic known as "niche filling". This is a compiler optimization
-used to reduce memory usage on types like `Option. \ 
+used to reduce memory usage on types like `Option`.
 > _Then a channel i follow on youtube uploaded a video about it, go watch it, the creator does a really nice job explaining it._
 > _[Niche filling: Rust's most satisfying optimization](https://youtu.be/Wg8fFrIsyuI?si=_4hrqyxz3DZYkBrB)_
 
@@ -52,4 +52,4 @@ assert_eq!(align_of::<NonZeroU8>(), align_of::<Option<NonZeroU8>>());
 
 # Conclusion
 Nice filling is one of many optimizations the rust compiler has, optimizing codebases to the last byte is what
-enables rust to get 
+enables rust to obtain maximum performace.
